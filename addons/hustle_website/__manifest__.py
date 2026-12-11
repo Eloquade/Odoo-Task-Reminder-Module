@@ -1,10 +1,10 @@
 {
     'name': 'Hustle Website Module',
     'version': '18.0',
-    'summary': 'Hustle Website summary',
-    'description': 'Longer Hustle Website description',
+    'summary': 'Static landing, login and register pages served as Odoo website routes',
+    'description': 'Ports a static HTML template into Odoo website controllers and QWeb views.',
     'license': 'LGPL-3',
-    'author': 'Yout Name',
+    'author': 'Lawrence Perez',
     'category': 'Website',
     'depends': ['base', 'website'],
     'data': [

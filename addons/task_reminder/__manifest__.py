@@ -1,9 +1,9 @@
 {
     'name': 'Task Reminder',
-    'version': '1.0',
-    'summary': 'Simple practice module to manage tasks with reminders',
-    'author': 'Your Name',
-    'website': 'https://www.example.com',  # optional
+    'version': '18.0.1.0.0',
+    'summary': 'Personal tasks with tags, offers and hourly deadline reminders',
+    'author': 'Lawrence Perez',
+    'website': 'https://github.com/Eloquade/Odoo-Task-Reminder-Module',
     'category': 'Productivity',
     'depends': ['base'],
     'data': [
@@ -17,7 +17,7 @@
     ],
     'images': ['static/description/icon.png'],
     'installable': True,
-    'application': True,   # 👈 this makes it show as a standalone app
+    'application': True,
     'auto_install': False,
     'license': 'LGPL-3',
 }
